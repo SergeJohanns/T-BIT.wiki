@@ -1,0 +1,5 @@
+Welcome to the T-BIT wiki, home of the project's documentation. Here you'll find everything you need to know to use or work on the system.
+
+T-BIT, or Telegram Bots In Terminal, is a telegram bot management system. It simplifies the task of creating telegram bots, as well as providing a tool to manage multiple bots at once. Creating bots is simpler because the framework for a bot already exists. To create new bots you only need to add commands and their functions in modules know as 'functionality cores'. You also need to provide the identifying OAuth token in a 'personality core', along with a name. Managing bots is done through the central 'bot manager' class, which is connected to a command-line interface.
+
+T-BIT uses the excellent wrapper [python-telegram-bot](https://python-telegram-bot.org/), which provides a Python wrapper around telegram's bot API. If you're just looking for a Python wrapper and don't mind writing the rest yourself (it's not too bad), go check them out.
